@@ -8,6 +8,7 @@ from std_msgs.msg import String
 
 class PyPublisher(Node):
     """ROS 2 node that publishes String messages on a topic."""
+
     def __init__(self):
         super().__init__('py_publisher')
         self.publisher_ = self.create_publisher(String, 'topic', 10)
